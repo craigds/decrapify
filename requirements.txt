@@ -4,11 +4,21 @@
 #
 #    pip-compile --no-index --no-emit-trusted-host --output-file requirements.txt requirements.in
 #
-appdirs==1.4.3            # via fissix
-attrs==19.1.0             # via bowler
+appdirs==1.4.3
+    # via fissix
+attrs==19.1.0
+    # via bowler
 bowler==0.8.0
-click==7.0                # via bowler, pip-tools
-fissix==19.2b1            # via bowler
+    # via -r requirements.in
+click==7.0
+    # via
+    #   bowler
+    #   pip-tools
+fissix==19.2b1
+    # via bowler
 pip-tools==3.8.0
-sh==1.12.14               # via bowler
-six==1.12.0               # via pip-tools
+    # via -r requirements.in
+sh==2.2.4
+    # via bowler
+six==1.12.0
+    # via pip-tools
